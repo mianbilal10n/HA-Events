@@ -1,0 +1,8 @@
+{
+  "name": "HA Events",
+  "description": "Discover HA Events for elegant celebrations, event planning and beautiful event styling. Contact us on WhatsApp to discuss your upcoming event.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
